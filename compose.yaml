@@ -1,0 +1,29 @@
+services:
+  radar:
+    build: .
+    restart: unless-stopped
+    init: true
+    volumes:
+      - ./var:/app/var
+      - ./config.toml:/app/config.toml:ro
+    healthcheck:
+      test: ["CMD","python","-c","import sqlite3,time; t=sqlite3.connect('file:var/radar.db?mode=ro',uri=True).execute(\"select v from meta where k='heartbeat'\").fetchone(); assert t and time.time()-float(t[0])<60"]
+      interval: 15s
+      timeout: 4s
+      retries: 3
+  web:
+    build: .
+    restart: unless-stopped
+    init: true
+    entrypoint: ["python", "-m", "radar.web"]
+    command: ["--host", "0.0.0.0", "--port", "3000"]
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./var:/app/var
+      - ./config.toml:/app/config.toml:ro
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; assert urllib.request.urlopen('http://127.0.0.1:3000/healthz',timeout=3).status==200"]
+      interval: 15s
+      timeout: 4s
+      retries: 3

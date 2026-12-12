@@ -1,0 +1,15 @@
+database = "var/radar.db"
+poll_seconds = 120
+jitter = 15
+timezone = "Asia/Shanghai"
+digest_hour = 21
+allowed_hosts = ["bbs.nga.cn", "public.api.bsky.app", "mastodon.social", "www.python.org", "blog.python.org", "peps.python.org"]
+official_hosts = ["blog.python.org", "peps.python.org"]
+backup_days = 7
+[nga_session]
+enabled = true
+
+[channels.inbox]
+type = "inbox"
+
+# Model options and production webhook destinations are opt-in.

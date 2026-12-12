@@ -1,0 +1,16 @@
+# Merge selected sections into your own config, then approve each HTTPS host under allowed_hosts.
+# Supply credentials only through deployment environment variables.
+[channels.mobile]
+type = "webhook"
+url = "https://receiver.example.org/radar"
+[models]
+allow_sources = ["bluesky","mastodon","feed"]
+daily_limit_micros = 100000
+[models.small]
+name = "replace-with-deployed-model"
+url = "https://model.example.org/v1/chat/completions"
+key_env = "RADAR_MODEL_TOKEN"
+# Set actual unit prices in millionths of one currency unit per million tokens.
+# Both price fields are required before calls will be made.
+# input_micros_per_million = ...
+# output_micros_per_million = ...

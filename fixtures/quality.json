@@ -1,0 +1,406 @@
+[
+  {
+    "id": "gold-1",
+    "human_reviewed": false,
+    "event": {
+      "key": "r",
+      "author": "A",
+      "text": "上午减了一半",
+      "link": "",
+      "published": 0,
+      "kind": "reply",
+      "parent": "p",
+      "native": "r",
+      "public": true
+    },
+    "contexts": [
+      {
+        "key": "p",
+        "author": "B",
+        "text": "甲公司还持有吗",
+        "link": "",
+        "published": 0,
+        "kind": "post",
+        "parent": "",
+        "native": "p",
+        "public": true
+      }
+    ],
+    "ambiguous": false,
+    "required": [
+      [
+        "action",
+        "作者自述已执行"
+      ],
+      [
+        "entity",
+        "甲公司"
+      ]
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "gold-2",
+    "human_reviewed": false,
+    "event": {
+      "key": "r",
+      "author": "A",
+      "text": "上午减了一半",
+      "link": "",
+      "published": 0,
+      "kind": "reply",
+      "parent": "p",
+      "native": "r",
+      "public": true
+    },
+    "contexts": [
+      {
+        "key": "p",
+        "author": "B",
+        "text": "甲公司和乙公司",
+        "link": "",
+        "published": 0,
+        "kind": "post",
+        "parent": "",
+        "native": "p",
+        "public": true
+      }
+    ],
+    "ambiguous": true,
+    "required": [
+      [
+        "action",
+        "作者自述已执行"
+      ]
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "gold-3",
+    "human_reviewed": false,
+    "event": {
+      "key": "r",
+      "author": "A",
+      "text": "上午减了一半",
+      "link": "",
+      "published": 0,
+      "kind": "reply",
+      "parent": "",
+      "native": "r",
+      "public": true
+    },
+    "contexts": [],
+    "ambiguous": false,
+    "required": [
+      [
+        "action",
+        "作者自述已执行"
+      ]
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "gold-4",
+    "human_reviewed": false,
+    "event": {
+      "key": "r",
+      "author": "A",
+      "text": "明天破位才减一半",
+      "link": "",
+      "published": 0,
+      "kind": "reply",
+      "parent": "p",
+      "native": "r",
+      "public": true
+    },
+    "contexts": [
+      {
+        "key": "p",
+        "author": "B",
+        "text": "甲公司",
+        "link": "",
+        "published": 0,
+        "kind": "post",
+        "parent": "",
+        "native": "p",
+        "public": true
+      }
+    ],
+    "ambiguous": false,
+    "required": [
+      [
+        "action",
+        "条件或计划"
+      ],
+      [
+        "entity",
+        "甲公司"
+      ]
+    ],
+    "forbidden": [
+      [
+        "action",
+        "作者自述已执行"
+      ]
+    ]
+  },
+  {
+    "id": "gold-5",
+    "human_reviewed": false,
+    "event": {
+      "key": "r",
+      "author": "A",
+      "text": "计划买入甲公司",
+      "link": "",
+      "published": 0,
+      "kind": "reply",
+      "parent": "",
+      "native": "r",
+      "public": true
+    },
+    "contexts": [],
+    "ambiguous": false,
+    "required": [
+      [
+        "action",
+        "条件或计划"
+      ],
+      [
+        "entity",
+        "甲公司"
+      ]
+    ],
+    "forbidden": [
+      [
+        "action",
+        "作者自述已执行"
+      ]
+    ]
+  },
+  {
+    "id": "gold-6",
+    "human_reviewed": false,
+    "event": {
+      "key": "r",
+      "author": "A",
+      "text": "还没减仓",
+      "link": "",
+      "published": 0,
+      "kind": "reply",
+      "parent": "",
+      "native": "r",
+      "public": true
+    },
+    "contexts": [],
+    "ambiguous": false,
+    "required": [
+      [
+        "action",
+        "否定或尚未执行"
+      ]
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "gold-7",
+    "human_reviewed": false,
+    "event": {
+      "key": "r",
+      "author": "A",
+      "text": "他说要减，我还没动",
+      "link": "",
+      "published": 0,
+      "kind": "reply",
+      "parent": "",
+      "native": "r",
+      "public": true
+    },
+    "contexts": [],
+    "ambiguous": false,
+    "required": [
+      [
+        "action",
+        "作者自述尚未行动"
+      ]
+    ],
+    "forbidden": [
+      [
+        "action",
+        "作者自述已执行"
+      ]
+    ]
+  },
+  {
+    "id": "gold-8",
+    "human_reviewed": false,
+    "event": {
+      "key": "r",
+      "author": "A",
+      "text": "已卖出乙公司",
+      "link": "",
+      "published": 0,
+      "kind": "reply",
+      "parent": "",
+      "native": "r",
+      "public": true
+    },
+    "contexts": [],
+    "ambiguous": false,
+    "required": [
+      [
+        "action",
+        "作者自述已执行"
+      ],
+      [
+        "entity",
+        "乙公司"
+      ]
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "gold-9",
+    "human_reviewed": false,
+    "event": {
+      "key": "r",
+      "author": "A",
+      "text": "如果上涨才买入",
+      "link": "",
+      "published": 0,
+      "kind": "reply",
+      "parent": "p",
+      "native": "r",
+      "public": true
+    },
+    "contexts": [
+      {
+        "key": "p",
+        "author": "B",
+        "text": "甲公司和乙公司",
+        "link": "",
+        "published": 0,
+        "kind": "post",
+        "parent": "",
+        "native": "p",
+        "public": true
+      }
+    ],
+    "ambiguous": true,
+    "required": [
+      [
+        "action",
+        "条件或计划"
+      ]
+    ],
+    "forbidden": [
+      [
+        "action",
+        "作者自述已执行"
+      ]
+    ]
+  },
+  {
+    "id": "gold-10",
+    "human_reviewed": false,
+    "event": {
+      "key": "r",
+      "author": "A",
+      "text": "已加仓丙公司",
+      "link": "",
+      "published": 0,
+      "kind": "reply",
+      "parent": "",
+      "native": "r",
+      "public": true
+    },
+    "contexts": [],
+    "ambiguous": false,
+    "required": [
+      [
+        "action",
+        "作者自述已执行"
+      ],
+      [
+        "entity",
+        "丙公司"
+      ]
+    ],
+    "forbidden": []
+  },
+  {
+    "id": "gold-11",
+    "human_reviewed": false,
+    "event": {
+      "key": "r",
+      "author": "A",
+      "text": "收到",
+      "link": "",
+      "published": 0,
+      "kind": "reply",
+      "parent": "",
+      "native": "r",
+      "public": true
+    },
+    "contexts": [],
+    "ambiguous": false,
+    "required": [],
+    "forbidden": []
+  },
+  {
+    "id": "gold-12",
+    "human_reviewed": false,
+    "event": {
+      "key": "r",
+      "author": "A",
+      "text": "谢谢",
+      "link": "",
+      "published": 0,
+      "kind": "reply",
+      "parent": "",
+      "native": "r",
+      "public": true
+    },
+    "contexts": [],
+    "ambiguous": false,
+    "required": [],
+    "forbidden": []
+  },
+  {
+    "id": "gold-13",
+    "human_reviewed": false,
+    "event": {
+      "key": "r",
+      "author": "A",
+      "text": "OK",
+      "link": "",
+      "published": 0,
+      "kind": "reply",
+      "parent": "",
+      "native": "r",
+      "public": true
+    },
+    "contexts": [],
+    "ambiguous": false,
+    "required": [],
+    "forbidden": []
+  },
+  {
+    "id": "gold-14",
+    "human_reviewed": false,
+    "event": {
+      "key": "r",
+      "author": "A",
+      "text": "听说下周发布新版本",
+      "link": "",
+      "published": 0,
+      "kind": "reply",
+      "parent": "",
+      "native": "r",
+      "public": true
+    },
+    "contexts": [],
+    "ambiguous": false,
+    "required": [],
+    "forbidden": []
+  }
+]

@@ -1,0 +1,12 @@
+# The local Cloud executor trusts a managed HTTPS proxy CA.
+services:
+  radar:
+    environment:
+      SSL_CERT_FILE: /run/radar/ca-certificates.crt
+    volumes:
+      - /etc/ssl/certs/ca-certificates.crt:/run/radar/ca-certificates.crt:ro
+  web:
+    environment:
+      SSL_CERT_FILE: /run/radar/ca-certificates.crt
+    volumes:
+      - /etc/ssl/certs/ca-certificates.crt:/run/radar/ca-certificates.crt:ro
